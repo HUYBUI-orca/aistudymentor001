@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">AI Study Mentor</string>
+
+    <!-- Navigation & Titles -->
+    <string name="title_study">Học Tập</string>
+    <string name="title_ask">Hỏi bài AI</string>
+    <string name="title_history">Lịch sử</string>
+    <string name="title_progress">Tiến độ học tập</string>
+    <string name="title_account">Tài khoản</string>
+    <string name="title_profile">Trang cá nhân</string>
+    <string name="title_notifications">Thông báo</string>
+    <string name="title_login">Đăng nhập</string>
+    <string name="title_register">Tạo tài khoản</string>
+    <string name="title_onboarding">Cập nhật thông tin</string>
+    <string name="action_logout">Đăng xuất</string>
+    <string name="action_save">Lưu</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_edit">Chỉnh sửa</string>
+    <string name="action_continue">Bắt đầu học</string>
+    <string name="action_start_quiz">Bắt đầu làm bài</string>
+
+    <!-- Notification Items -->
+    <string name="notif_item_1">Nhắc nhở ôn tập các câu trả lời đã đánh dấu.</string>
+    <string name="notif_item_2">Thông báo khi người dùng mắc lỗi lặp lại trong các câu hỏi tương tự.</string>
+    <string name="notif_item_3">Gửi thông điệp động viên dựa trên hoạt động học tập.</string>
+    <string name="notif_item_4">Tóm tắt quá trình học tập hằng ngày hoặc hằng tuần.</string>
+
+    <!-- Prompts & Messages -->
+    <string name="logout_confirm_title">Đăng xuất</string>
+    <string name="logout_confirm_message">Bạn có chắc chắn muốn đăng xuất không?</string>
+</resources>

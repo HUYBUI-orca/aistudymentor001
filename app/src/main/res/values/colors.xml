@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#2057BD</color>
+    <color name="brand_dark">#17439A</color>
+    <color name="teal">#087563</color>
+    <color name="bg">#EDF3F7</color>
+    <color name="ink">#172C40</color>
+    <color name="muted">#566B7C</color>
+    <color name="right_bg">#E4F3EC</color>
+    <color name="wrong_bg">#FBECEB</color>
+    <color name="white">#FFFFFF</color>
+</resources>

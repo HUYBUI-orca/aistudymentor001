@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "445005756638",
+    "project_id": "studymentorai-5dbba",
+    "storage_bucket": "studymentorai-5dbba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:445005756638:android:3a26bb46712606e7d66a4f",
+        "android_client_info": {
+          "package_name": "com.assignment.aistudymentor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCCiJaxlOzX6IpO8bJk8pRZG-3jBthSLQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

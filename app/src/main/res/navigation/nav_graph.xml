@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/askFragment">
+
+    <fragment android:id="@+id/askFragment"
+        android:name="com.assignment.aistudymentor.ui.ask.AskFragment"
+        android:label="Hỏi bài AI" />
+
+    <fragment android:id="@+id/historyFragment"
+        android:name="com.assignment.aistudymentor.ui.history.HistoryFragment"
+        android:label="Lịch sử" />
+
+    <fragment android:id="@+id/dashboardFragment"
+        android:name="com.assignment.aistudymentor.ui.dashboard.DashboardFragment"
+        android:label="Tiến độ học tập" />
+
+    <fragment android:id="@+id/profileFragment"
+        android:name="com.assignment.aistudymentor.ui.profile.ProfileFragment"
+        android:label="Trang cá nhân" />
+
+</navigation>
